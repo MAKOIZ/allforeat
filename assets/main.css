@@ -1,0 +1,8 @@
+.bg-login {
+  font-family: 'Prompt', sans-serif;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvp5z5An4GtV1Ugit_Jy6ukhANDdLDN6O-6w&s') !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
